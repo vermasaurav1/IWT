@@ -1,0 +1,79 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+    ),
+    url("https://placehold.co/1600x600/174b87/ffffff?text=Welcome+to+ABC+College");
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 400px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* Section Headings */
+section h2 {
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+/* About Section */
+#about img {
+    width: 100%;
+}
+
+/* Course Cards */
+.card {
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Admission Form */
+form {
+    background-color: #ffffff;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .hero {
+        min-height: 320px;
+    }
+}
